@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeAlpha Event Registration</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🎟️ Event Registration</h1>
+    <p class="subtitle">CodeAlpha Backend Internship &mdash; Task 2</p>
+
+    <div class="card">
+      <h2>Upcoming Events</h2>
+      <div id="events"></div>
+    </div>
+
+    <div class="card" id="reg-card">
+      <h2>Register for an Event</h2>
+      <form id="reg-form" class="stack">
+        <select id="reg-event" required></select>
+        <input id="reg-name" type="text" placeholder="Full name" required />
+        <input id="reg-email" type="email" placeholder="Email address" required />
+        <input id="reg-phone" type="text" placeholder="Phone (optional)" />
+        <button type="submit">Register</button>
+      </form>
+      <p id="reg-msg" class="msg"></p>
+    </div>
+
+    <div class="card">
+      <h2>My Registrations</h2>
+      <form id="my-form" class="row">
+        <input id="my-email" type="email" placeholder="Enter your email" required />
+        <button type="submit">View / Manage</button>
+      </form>
+      <div id="my-list"></div>
+    </div>
+
+    <div class="card">
+      <h2>Organizer: Create Event</h2>
+      <p class="muted">Requires the organizer API key (default: <code>codealpha-organizer-secret</code>).</p>
+      <form id="event-form" class="stack">
+        <input id="ev-title" type="text" placeholder="Event title" required />
+        <input id="ev-date" type="date" required />
+        <input id="ev-location" type="text" placeholder="Location" />
+        <input id="ev-capacity" type="number" placeholder="Capacity (default 100)" min="1" />
+        <input id="ev-org-email" type="email" placeholder="Organizer email" required />
+        <input id="ev-key" type="text" placeholder="Organizer API key" required />
+        <button type="submit">Create Event</button>
+      </form>
+      <p id="ev-msg" class="msg"></p>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
